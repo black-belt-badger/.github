@@ -1,5 +1,7 @@
 We build Haskell libraries for financial data and AI applications. We explore functional programming, domain-driven design and formal methods through examples you can run.
 
+[Choose a library and try a working example](https://black-belt-badger.github.io/)
+
 ## Try something small
 
 - **[Find two SEC filings](https://github.com/black-belt-badger/sec-edgar-demo).** With the [demo installed](https://hackage.haskell.org/package/sec-edgar-demo-0.1.1.0), run `sec-edgar-demo --summary` to print the dates and accession numbers of two recorded Starbucks 10-Ks. It reads a bundled sample without contacting the SEC.
